@@ -10,7 +10,7 @@ Core Focuses
 
 • Software: Building computational tools and interactive simulation workflows for oncology research teams.
 • Biophysics & Generative AI: Combining generative protein and vector engineering with physics-based scoring to predict binding stability and target selectivity.
-• Precision Oncology Delivery: Focused on engineering targeted vectors (such as tumour-homing binders and engineered delivery capsids) against oncological receptors.
+• Precision Oncology Delivery: Focused on engineering targeted vectors against oncological receptors.
 
 Current Stage
 
